@@ -1,0 +1,304 @@
+body {
+  margin: 0;
+}
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+.clear-fix {
+  clear: both;
+}
+.hero-section {
+  background-color: whitesmoke;
+  padding-block: 60px;
+}
+.hero-section .header-info h1 {
+  margin: 0;
+}
+.hero-section .header-info {
+  display: inline-block;
+  width: 60%;
+  padding-top: 50px;
+}
+
+.hero-section .header-info #demo {
+  background-color: black;
+  border-radius: 10px;
+  padding: 10px;
+  text-decoration: none;
+  color: white;
+}
+.hero-section .header-info #demo1 {
+  border: 2px solid rgba(0, 0, 0, 0.427);
+  border-radius: 10px;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+  margin: 10px;
+}
+.hero-section .header-image {
+  display: inline-block;
+  width: 30%;
+  vertical-align: top;
+}
+.hero-section .header-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+.gym-section {
+  background-color: whitesmoke;
+  padding-block: 60px;
+}
+.gym-section .gym-info {
+  text-align: center;
+}
+.gym-section .gym-info h2 {
+  margin: 0;
+}
+
+.cards .card {
+  text-align: center;
+  border-radius: 20px;
+  float: left;
+  width: 30%;
+  margin-right: 2%;
+}
+
+.icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  margin: 30px auto;
+  text-align: center;
+  padding: 5px;
+}
+.inner-icon {
+  background-color: white;
+  width: 50%;
+  height: 50%;
+  border-radius: 10px;
+  margin: 15px auto;
+}
+.blue {
+  background-color: rgba(0, 72, 255, 0.174);
+}
+.blue .icon {
+  background-color: #2563eb;
+}
+.green {
+  background-color: rgba(24, 199, 111, 0.295);
+}
+.green .icon {
+  background-color: green;
+}
+.green .inner-icon {
+  border-radius: 50%;
+}
+.purple {
+  background-color: rgba(236, 176, 236, 0.806);
+  padding: 10px;
+}
+.purple .icon {
+  background-color: purple;
+}
+.purple .inner-icon {
+  border-radius: 5px;
+}
+.features .features-image {
+  width: 45%;
+  margin-top: 48px;
+}
+.features .features-image img {
+  width: 100%;
+  float: left;
+  border-radius: 10px;
+}
+.features-content {
+  float: right;
+  width: 50%;
+}
+.features-content .features-item {
+  border-left: 3px solid black;
+  padding-inline: 10px;
+}
+.members-section {
+  background-color: rgba(220, 220, 220, 0.521);
+  padding-block: 60px;
+}
+.members-section h2 {
+  margin: 0;
+}
+.members {
+  text-align: center;
+}
+.member-card {
+  text-align: center;
+  border-radius: 20px;
+  float: left;
+  width: 30%;
+  margin-right: 1%;
+}
+
+.member-card .member-image {
+  width: 25%;
+}
+.member-card .member-image img {
+  width: 100%;
+  float: left;
+  border-radius: 50%;
+  margin: 20px 20px 0;
+  padding: 10px;
+}
+.member-info {
+  padding: 20px;
+}
+.member-card.blue {
+  padding: 10px;
+  background-color: #9cb4e87a;
+}
+.member-card.green {
+  padding: 10px;
+  background-color: rgba(141, 215, 141, 0.263);
+}
+.member-card.purple {
+  padding: 10px;
+  background-color: rgba(234, 186, 234, 0.662);
+}
+.stats-section {
+  background-color: rgba(153, 191, 235, 0.123);
+  border-radius: 15px;
+  margin: 10px 10px 0;
+}
+.stat {
+  float: left;
+  padding: 10px;
+  margin: 1%;
+  width: 20%;
+  text-align: center;
+}
+.form-section {
+  background-color: whitesmoke;
+  padding-block: 60px;
+}
+.form-section .container {
+  margin: 0 auto;
+  width: 65%;
+}
+.form-header {
+  text-align: center;
+  margin-right: 48px;
+}
+.form-section .form-header h2 {
+  margin: 0;
+}
+.form-body {
+  width: 80%;
+  background-color: rgba(220, 220, 220, 0.521);
+  border-radius: 10px;
+  padding: 30px;
+  margin: 20px 50px 0;
+}
+.input-group {
+  float: left;
+  width: 45%;
+}
+input {
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+}
+.first-name {
+  margin-right: 4%;
+}
+.membership .types {
+  padding: 20px;
+  border-radius: 10px;
+  width: 95%;
+}
+.goals textarea {
+  padding: 30px;
+  border-radius: 10px;
+  width: 87%;
+}
+.button {
+  padding: 20px;
+  border-radius: 10px;
+  width: 93%;
+  background-color: black;
+  color: white;
+  margin: 10px 10px 0;
+}
+.text {
+  text-align: center;
+  color: rgba(0, 0, 0, 0.687);
+}
+.footer-section {
+  background-color: rgb(1, 1, 26);
+  padding-block: 60px;
+}
+.footer-col {
+  float: left;
+  width: 30%;
+}
+.footer-section .footer-about {
+  padding: 25px;
+  
+}
+.footer-section .footer-about h3 {
+  margin: 0;
+  color: whitesmoke;
+}
+.footer-section .footer-about a {
+  text-decoration: none;
+  color: rgb(153, 161, 175);
+  margin-right: 15px;
+}
+.footer-section .footer-about p {
+  color: rgb(153, 161, 175);
+}
+.footer-links {
+  padding: 15px;
+ 
+}
+.footer-section .footer-links h3 {
+  color: whitesmoke;
+  margin-left: 20px;
+  
+}
+.footer-section .footer-links a {
+  text-decoration: none;
+  color: rgb(153, 161, 175);
+}
+.footer-section .footer-links li {
+  padding-bottom: 10px;
+}
+.footer-contact{
+ 
+  padding: 7px;
+
+}
+.footer-contact h3 , h4{
+  color: whitesmoke;
+}
+.footer-contact a{
+  text-decoration: none;
+  color: rgb(153, 161, 175);
+}
+.footer-contact p{
+   color: rgb(153, 161, 175);
+}
+.footer-bottom{
+  border-top: 1px solid rgb(153, 161, 175);
+}
+.footer-bottom .footer-text{
+  color:  rgb(153, 161, 175);
+  float: left;
+}
+.footer-bottom .footer-policy{
+  float: right;
+}
+.footer-bottom .footer-policy a{
+   text-decoration: none;
+  color: rgb(153, 161, 175);
+  padding: 10px;
+}
